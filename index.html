@@ -3,101 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Навчальний сайт з вебпрограмування">
-    <title>Лабораторна 2 - Головна</title>
+    <title>Головна</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- Посилання для переходу до основного контенту -->
-<a class="skip-link" href="#main">Перейти до основного контенту</a>
+    <header class="header">
+        <h1 class="header__title">Мій перший вебсайт</h1>
 
-<!-- Шапка сайту -->
-<header class="site-header">
-    <h1>Мій навчальний сайт</h1>
+        <nav class="navigation">
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="navigation__link navigation__link--active"
+                       href="index.html">Головна</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link"
+                       href="about.html">Про нас</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link"
+                       href="contacts.html">Контакти</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- Навігація між сторінками -->
-    <nav aria-label="Головна навігація">
-        <ul>
-            <li><a href="index.html" aria-current="page">Головна</a></li>
-            <li><a href="about.html">Про нас</a></li>
-            <li><a href="contacts.html">Контакти</a></li>
-        </ul>
-    </nav>
-</header>
+    <main class="main">
 
-<!-- Основний контент -->
-<main id="main">
+        <article class="article">
+            <h2 class="article__title">Вітаємо на нашому сайті!</h2>
 
-    <!-- Самостійний інформаційний блок -->
-    <article class="news">
-        <header>
-            <h2>Новини</h2>
-        </header>
+            <p class="article__text">
+                Цей сайт створено в рамках лабораторних робіт
+                з вебпрограмування.
+            </p>
 
-        <p>Починаю вивчати основи вебпрограмування.</p>
+            <figure class="media media--framed">
+                <img class="media__img"
+                    src="photo_2026-10-30_10-51-47.jpg"
+                    alt="Фотографія">
 
-        <!-- Зображення з підписом -->
-        <figure>
-            <img src="./photo_2026-10-30_10-51-47.jpg"
-                 alt="Навчальне зображення" width="300">
-            <figcaption>Мій навчальний проєкт</figcaption>
-        </figure>
-    </article>
+                <figcaption class="media__caption">
+                    Фотографія
+                </figcaption>
+            </figure>
+        </article>
 
-    <!-- Секція зі списком -->
-    <section aria-labelledby="benefits-title">
-        <h3 id="benefits-title">Наші переваги</h3>
-        <ul>
-            <li>Вивчення сучасних технологій</li>
-            <li>Практичні завдання</li>
-            <li>Розробка вебсайтів</li>
-        </ul>
-    </section>
+        <section class="services">
+            <h2 class="services__title">Наші послуги</h2>
 
-    <!-- Секція з таблицею -->
-    <section aria-labelledby="services-title">
-        <h3 id="services-title">Наші послуги</h3>
+            <table class="services__table">
+                <thead>
+                    <tr>
+                        <th class="services__header">Послуга</th>
+                        <th class="services__header">Вартість</th>
+                    </tr>
+                </thead>
 
-        <table>
-            <thead>
-                <tr>
-                    <th scope="col">Послуга</th>
-                    <th scope="col">Опис</th>
-                    <th scope="col">Ціна</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>HTML</td>
-                    <td>Створення сторінки</td>
-                    <td>500 грн</td>
-                </tr>
-                <tr>
-                    <td>CSS</td>
-                    <td>Оформлення сторінки</td>
-                    <td>300 грн</td>
-                </tr>
-                <tr>
-                    <td>Підтримка</td>
-                    <td>Оновлення сайту</td>
-                    <td>200 грн</td>
-                </tr>
-            </tbody>
-        </table>
-    </section>
-</main>
+                <tbody>
+                    <tr>
+                        <td class="services__cell">Розробка сайту</td>
+                        <td class="services__cell">5000 грн</td>
+                    </tr>
+                    <tr>
+                        <td class="services__cell">Вебдизайн</td>
+                        <td class="services__cell">3000 грн</td>
+                    </tr>
+                    <tr>
+                        <td class="services__cell">Підтримка сайту</td>
+                        <td class="services__cell">1000 грн</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-<!-- Додаткова інформація -->
-<aside aria-label="Додаткова інформація">
-    <h3>Корисні посилання</h3>
-    <a href="https://developer.mozilla.org/"
-       target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
-</aside>
+        <aside class="sidebar sidebar--links">
+            <h3 class="sidebar__title">Корисні посилання</h3>
 
-<!-- Нижня частина сайту -->
-<footer class="site-footer">
-    <p>© 2026 Іван, група [номер групи]</p>
-</footer>
+            <ul>
+                <li>
+                    <a href="https://developer.mozilla.org/">
+                        MDN Web Docs
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/">GitHub</a>
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Мій вебсайт</p>
+    </footer>
 
 </body>
 </html>

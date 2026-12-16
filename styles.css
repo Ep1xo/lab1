@@ -1,0 +1,255 @@
+/* CSS-змінні для повторного використання */
+:root {
+    --primary: #2563eb;
+    --background: #f1f5f9;
+    --text: #1e293b;
+    --border: #cbd5e1;
+    --radius: 8px;
+}
+
+/* Налаштування блочної моделі */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Загальні стилі сторінки */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Селектор тегу */
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* Псевдоклас наведення */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Атрибутивний селектор */
+a[href^="https"] {
+    font-weight: bold;
+}
+
+/* Блок Header */
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Елемент блоку Header */
+.header__title {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* Навігація */
+.navigation__list {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.navigation__item {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.navigation__link {
+    color: white;
+}
+
+.navigation__link:hover {
+    color: #dbeafe;
+}
+
+/* BEM-модифікатор активного посилання */
+.navigation__link--active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Основний контент */
+.main {
+    width: 90%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+/* Статті */
+.article {
+    margin-bottom: 20px;
+}
+
+.article__title {
+    font-size: 1.5rem;
+}
+
+.article__text {
+    margin-bottom: 15px;
+}
+
+/* Зображення */
+.media {
+    margin: 15px 0;
+}
+
+/* BEM-модифікатор рамки */
+.media--framed {
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.media__img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: auto;
+}
+
+.media__caption {
+    text-align: center;
+    color: gray;
+    font-size: 0.9rem;
+}
+
+/* Таблиця */
+.services__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.services__header,
+.services__cell {
+    border: 1px solid var(--border);
+    padding: 10px;
+    text-align: left;
+}
+
+.services__header {
+    background: #dbeafe;
+}
+
+/* Псевдоклас для парних рядків */
+.services__table tbody tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+/* Бічний інформаційний блок */
+.sidebar {
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: var(--radius);
+}
+
+.sidebar__title {
+    margin-top: 0;
+}
+
+/* Модифікатори одного блоку */
+.sidebar--links {
+    background: #dbeafe;
+}
+
+.sidebar--values {
+    background: #cffafe;
+}
+
+.sidebar--social {
+    background: #dcfce7;
+}
+
+/* Форма */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact-form__item {
+    margin-bottom: 15px;
+}
+
+.contact-form__label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact-form__input,
+.contact-form__textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font: inherit;
+}
+
+/* Селектор за ID */
+#message {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Атрибутивний селектор */
+input[required] {
+    background: #fafafa;
+}
+
+/* Стан фокусу */
+.contact-form__input:focus,
+.contact-form__textarea:focus {
+    outline: 2px solid var(--primary);
+}
+
+/* Правильно заповнене поле */
+.contact-form__input:valid,
+.contact-form__textarea:valid {
+    border-color: green;
+}
+
+/* Неправильно заповнене поле */
+.contact-form__input:invalid:not(:placeholder-shown) {
+    border-color: red;
+}
+
+/* Кнопка форми */
+.contact-form__button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font: inherit;
+}
+
+.contact-form__button:hover {
+    background: #1d4ed8;
+}
+
+/* Нижня частина сторінки */
+.footer {
+    background: #1e293b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.footer p {
+    margin: 0;
+}
