@@ -2,13 +2,102 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Лабораторна робота №1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Навчальний сайт з вебпрограмування">
+    <title>Лабораторна 2 - Головна</title>
 </head>
 <body>
-    <!-- Заголовок сторінки -->
-    <h1>Моя перша вебсторінка</h1>
 
-    <!-- Текстовий абзац -->
-    <p>Лабораторна робота з вебпрограмування.</p>
+<!-- Посилання для переходу до основного контенту -->
+<a class="skip-link" href="#main">Перейти до основного контенту</a>
+
+<!-- Шапка сайту -->
+<header class="site-header">
+    <h1>Мій навчальний сайт</h1>
+
+    <!-- Навігація між сторінками -->
+    <nav aria-label="Головна навігація">
+        <ul>
+            <li><a href="index.html" aria-current="page">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Основний контент -->
+<main id="main">
+
+    <!-- Самостійний інформаційний блок -->
+    <article class="news">
+        <header>
+            <h2>Новини</h2>
+        </header>
+
+        <p>Починаю вивчати основи вебпрограмування.</p>
+
+        <!-- Зображення з підписом -->
+        <figure>
+            <img src="./photo_2026-10-30_10-51-47.jpg"
+                 alt="Навчальне зображення" width="300">
+            <figcaption>Мій навчальний проєкт</figcaption>
+        </figure>
+    </article>
+
+    <!-- Секція зі списком -->
+    <section aria-labelledby="benefits-title">
+        <h3 id="benefits-title">Наші переваги</h3>
+        <ul>
+            <li>Вивчення сучасних технологій</li>
+            <li>Практичні завдання</li>
+            <li>Розробка вебсайтів</li>
+        </ul>
+    </section>
+
+    <!-- Секція з таблицею -->
+    <section aria-labelledby="services-title">
+        <h3 id="services-title">Наші послуги</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Послуга</th>
+                    <th scope="col">Опис</th>
+                    <th scope="col">Ціна</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Створення сторінки</td>
+                    <td>500 грн</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Оформлення сторінки</td>
+                    <td>300 грн</td>
+                </tr>
+                <tr>
+                    <td>Підтримка</td>
+                    <td>Оновлення сайту</td>
+                    <td>200 грн</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<!-- Додаткова інформація -->
+<aside aria-label="Додаткова інформація">
+    <h3>Корисні посилання</h3>
+    <a href="https://developer.mozilla.org/"
+       target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
+</aside>
+
+<!-- Нижня частина сайту -->
+<footer class="site-footer">
+    <p>© 2026 Іван, група [номер групи]</p>
+</footer>
+
 </body>
 </html>
