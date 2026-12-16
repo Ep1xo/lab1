@@ -8,96 +8,166 @@
 </head>
 <body>
 
-    <header class="header">
-        <h1 class="header__title">Мій перший вебсайт</h1>
+<div class="layout">
 
-        <nav class="navigation">
-            <ul class="navigation__list">
-                <li class="navigation__item">
-                    <a class="navigation__link navigation__link--active"
-                       href="index.html">Головна</a>
-                </li>
-                <li class="navigation__item">
-                    <a class="navigation__link"
-                       href="about.html">Про нас</a>
-                </li>
-                <li class="navigation__item">
-                    <a class="navigation__link"
-                       href="contacts.html">Контакти</a>
-                </li>
-            </ul>
+    <header class="header">
+        <h1 class="header__title">Лабораторна №4</h1>
+
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Головна</a>
+            <a href="about.html" class="nav__link">Про нас</a>
+            <a href="contacts.html" class="nav__link nav__link--cta">
+                Контакти
+            </a>
         </nav>
     </header>
 
-    <main class="main">
+    <aside class="sidenav">
 
-        <article class="article">
-            <h2 class="article__title">Вітаємо на нашому сайті!</h2>
-
-            <p class="article__text">
-                Цей сайт створено в рамках лабораторних робіт
-                з вебпрограмування.
-            </p>
-
-            <figure class="media media--framed">
-                <img class="media__img"
-                    src="photo_2026-10-30_10-51-47.jpg"
-                    alt="Фотографія">
-
-                <figcaption class="media__caption">
-                    Фотографія
-                </figcaption>
-            </figure>
-        </article>
-
-        <section class="services">
-            <h2 class="services__title">Наші послуги</h2>
-
-            <table class="services__table">
-                <thead>
-                    <tr>
-                        <th class="services__header">Послуга</th>
-                        <th class="services__header">Вартість</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td class="services__cell">Розробка сайту</td>
-                        <td class="services__cell">5000 грн</td>
-                    </tr>
-                    <tr>
-                        <td class="services__cell">Вебдизайн</td>
-                        <td class="services__cell">3000 грн</td>
-                    </tr>
-                    <tr>
-                        <td class="services__cell">Підтримка сайту</td>
-                        <td class="services__cell">1000 грн</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <aside class="sidebar sidebar--links">
-            <h3 class="sidebar__title">Корисні посилання</h3>
-
-            <ul>
+        <section class="sidebar">
+            <h2 class="sidebar__title">Корисні посилання</h2>
+            <ul class="sidebar__list">
                 <li>
                     <a href="https://developer.mozilla.org/">
                         MDN Web Docs
                     </a>
                 </li>
-                <li>
-                    <a href="https://github.com/">GitHub</a>
-                </li>
             </ul>
-        </aside>
+        </section>
+
+        <section class="sidebar">
+            <h2 class="sidebar__title">Цінності</h2>
+            <ul class="sidebar__list">
+                <li>Якість коду та прозорість</li>
+                <li>Навчання через практику</li>
+                <li>Комунікація та підтримка</li>
+            </ul>
+        </section>
+
+        <section class="sidebar">
+            <h2 class="sidebar__title">Соціальні мережі</h2>
+            <ul class="sidebar__list">
+                <li><a href="https://facebook.com">Facebook</a></li>
+                <li><a href="https://instagram.com">Instagram</a></li>
+                <li><a href="https://linkedin.com">LinkedIn</a></li>
+            </ul>
+        </section>
+
+    </aside>
+
+    <main class="main">
+
+        <section class="news">
+            <h2 class="news__title">Останні новини</h2>
+
+            <div class="news__list">
+
+                <article class="news-card">
+                    <figure class="media media--framed">
+                        <img
+                            src="photo_2026-10-30_10-51-47.jpg"
+                            alt="Перша новина"
+                            class="media__img">
+                    </figure>
+
+                    <h3 class="news-card__title">
+                        Старт навчального веб-проєкту
+                    </h3>
+
+                    <p class="news-card__excerpt">
+                        Розпочинаємо роботу над створенням
+                        сучасного вебсайту.
+                    </p>
+
+                    <div class="news-card__meta">
+                        <time datetime="2026-10-30">
+                            30.10.2026
+                        </time>
+                        <a href="about.html" class="news-card__link">
+                            Читати далі
+                        </a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <figure class="media media--framed">
+                        <img
+                            src="photo_2026-10-30_10-51-47.jpg"
+                            alt="Друга новина"
+                            class="media__img">
+                    </figure>
+
+                    <h3 class="news-card__title">
+                        Flexbox та Grid
+                    </h3>
+
+                    <p class="news-card__excerpt">
+                        Вивчаємо сучасні способи розміщення
+                        елементів вебсторінки.
+                    </p>
+
+                    <div class="news-card__meta">
+                        <time datetime="2026-11-01">
+                            01.11.2026
+                        </time>
+                        <a href="about.html" class="news-card__link">
+                            Читати далі
+                        </a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <figure class="media media--framed">
+                        <img
+                            src="photo_2026-10-30_10-51-47.jpg"
+                            alt="Третя новина"
+                            class="media__img">
+                    </figure>
+
+                    <h3 class="news-card__title">
+                        Оновлення сайту
+                    </h3>
+
+                    <p class="news-card__excerpt">
+                        Покращено структуру сторінок
+                        та адаптивність інтерфейсу.
+                    </p>
+
+                    <div class="news-card__meta">
+                        <time datetime="2026-11-05">
+                            05.11.2026
+                        </time>
+                        <a href="about.html" class="news-card__link">
+                            Читати далі
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
 
     </main>
 
     <footer class="footer">
-        <p>© 2026 Мій вебсайт</p>
+        <div class="footer__inner">
+
+            <p class="footer__text">
+                &copy; 2026 Навчальний вебпроєкт
+            </p>
+
+            <section class="footer__contacts">
+                <h2 class="footer__title">Наші контакти</h2>
+                <ul class="footer__list">
+                    <li>Email: example@example.com</li>
+                    <li>Телефон: +380 00 000 00 00</li>
+                    <li>Адреса: Запоріжжя, Україна</li>
+                </ul>
+            </section>
+
+        </div>
     </footer>
+
+</div>
 
 </body>
 </html>

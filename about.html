@@ -8,69 +8,98 @@
 </head>
 <body>
 
-    <header class="header">
-        <h1 class="header__title">Мій перший вебсайт</h1>
+<div class="layout">
 
-        <nav class="navigation">
-            <ul class="navigation__list">
-                <li class="navigation__item">
-                    <a class="navigation__link"
-                       href="index.html">Головна</a>
-                </li>
-                <li class="navigation__item">
-                    <a class="navigation__link navigation__link--active"
-                       href="about.html">Про нас</a>
-                </li>
-                <li class="navigation__item">
-                    <a class="navigation__link"
-                       href="contacts.html">Контакти</a>
-                </li>
-            </ul>
+    <header class="header">
+        <h1 class="header__title">Лабораторна №4</h1>
+
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Головна</a>
+            <a href="about.html" class="nav__link">Про нас</a>
+            <a href="contacts.html" class="nav__link nav__link--cta">
+                Контакти
+            </a>
         </nav>
     </header>
 
-    <main class="main">
+    <aside class="sidenav">
 
-        <article class="article">
-            <h2 class="article__title">Про нас</h2>
-
-            <p class="article__text">
-                Ми займаємося вивченням сучасних технологій
-                веброзробки.
-            </p>
-
-            <p class="article__text">
-                Наша мета — навчитися створювати зручні,
-                функціональні та сучасні вебсайти.
-            </p>
-        </article>
-
-        <section class="article">
-            <h2 class="article__title">Наші технології</h2>
-
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Git</li>
+        <section class="sidebar">
+            <h2 class="sidebar__title">Корисні посилання</h2>
+            <ul class="sidebar__list">
+                <li>
+                    <a href="https://developer.mozilla.org/">
+                        MDN Web Docs
+                    </a>
+                </li>
             </ul>
         </section>
 
-        <aside class="sidebar sidebar--values">
-            <h3 class="sidebar__title">Наші цінності</h3>
-
-            <ul>
-                <li>Якість</li>
-                <li>Простота</li>
-                <li>Постійний розвиток</li>
+        <section class="sidebar">
+            <h2 class="sidebar__title">Цінності</h2>
+            <ul class="sidebar__list">
+                <li>Якість коду та прозорість</li>
+                <li>Навчання через практику</li>
+                <li>Комунікація та підтримка</li>
             </ul>
-        </aside>
+        </section>
+
+        <section class="sidebar">
+            <h2 class="sidebar__title">Соціальні мережі</h2>
+            <ul class="sidebar__list">
+                <li><a href="https://facebook.com">Facebook</a></li>
+                <li><a href="https://instagram.com">Instagram</a></li>
+                <li><a href="https://linkedin.com">LinkedIn</a></li>
+            </ul>
+        </section>
+
+    </aside>
+
+    <main class="main">
+
+        <article class="about-article">
+            <h2 class="about-article__title">
+                Про нашу команду
+            </h2>
+
+            <p class="about-article__text">
+                Ми — команда студентів, що вивчає
+                вебпрограмування.
+            </p>
+        </article>
+
+        <section class="skills">
+            <h3 class="skills__title">Наші навички</h3>
+
+            <ul class="skills__list">
+                <li>HTML, CSS, JavaScript</li>
+                <li>Flexbox та Grid</li>
+                <li>Git та GitHub</li>
+            </ul>
+        </section>
 
     </main>
 
     <footer class="footer">
-        <p>© 2026 Мій вебсайт</p>
+        <div class="footer__inner">
+
+            <p class="footer__text">
+                &copy; 2026 Навчальний вебпроєкт
+            </p>
+
+            <section class="footer__contacts">
+                <h2 class="footer__title">Наші контакти</h2>
+                <ul class="footer__list">
+                    <li>Email: example@example.com</li>
+                    <li>Телефон: +380 00 000 00 00</li>
+                    <li>Адреса: Запоріжжя, Україна</li>
+                </ul>
+            </section>
+
+        </div>
     </footer>
+
+</div>
 
 </body>
 </html>

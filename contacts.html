@@ -8,91 +8,128 @@
 </head>
 <body>
 
-    <header class="header">
-        <h1 class="header__title">Мій перший вебсайт</h1>
+<div class="layout">
 
-        <nav class="navigation">
-            <ul class="navigation__list">
-                <li class="navigation__item">
-                    <a class="navigation__link"
-                       href="index.html">Головна</a>
-                </li>
-                <li class="navigation__item">
-                    <a class="navigation__link"
-                       href="about.html">Про нас</a>
-                </li>
-                <li class="navigation__item">
-                    <a class="navigation__link navigation__link--active"
-                       href="contacts.html">Контакти</a>
-                </li>
-            </ul>
+    <header class="header">
+        <h1 class="header__title">Лабораторна №4</h1>
+
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Головна</a>
+            <a href="about.html" class="nav__link">Про нас</a>
+            <a href="contacts.html" class="nav__link nav__link--cta">
+                Контакти
+            </a>
         </nav>
     </header>
 
+    <aside class="sidenav">
+
+        <section class="sidebar">
+            <h2 class="sidebar__title">Корисні посилання</h2>
+            <ul class="sidebar__list">
+                <li>
+                    <a href="https://developer.mozilla.org/">
+                        MDN Web Docs
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="sidebar">
+            <h2 class="sidebar__title">Цінності</h2>
+            <ul class="sidebar__list">
+                <li>Якість коду та прозорість</li>
+                <li>Навчання через практику</li>
+                <li>Комунікація та підтримка</li>
+            </ul>
+        </section>
+
+        <section class="sidebar">
+            <h2 class="sidebar__title">Соціальні мережі</h2>
+            <ul class="sidebar__list">
+                <li><a href="https://facebook.com">Facebook</a></li>
+                <li><a href="https://instagram.com">Instagram</a></li>
+                <li><a href="https://linkedin.com">LinkedIn</a></li>
+            </ul>
+        </section>
+
+    </aside>
+
     <main class="main">
 
-        <h2>Зв'язатися з нами</h2>
+        <h2 class="main__title">Зв'язатися з нами</h2>
 
         <form class="contact-form" action="#" method="post">
 
             <div class="contact-form__item">
-                <label class="contact-form__label" for="name">
+                <label for="name" class="contact-form__label">
                     Ім'я
                 </label>
 
-                <input class="contact-form__input"
-                       type="text"
-                       id="name"
-                       name="name"
-                       placeholder="Ваше ім'я"
-                       required>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="contact-form__input"
+                    placeholder="Ваше ім'я"
+                    required>
             </div>
 
             <div class="contact-form__item">
-                <label class="contact-form__label" for="email">
+                <label for="email" class="contact-form__label">
                     Email
                 </label>
 
-                <input class="contact-form__input"
-                       type="email"
-                       id="email"
-                       name="email"
-                       placeholder="Ваш email"
-                       required>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="contact-form__input"
+                    placeholder="Ваш email"
+                    required>
             </div>
 
             <div class="contact-form__item">
-                <label class="contact-form__label" for="message">
+                <label for="message" class="contact-form__label">
                     Повідомлення
                 </label>
 
-                <textarea class="contact-form__textarea"
-                          id="message"
-                          name="message"
-                          placeholder="Ваше повідомлення"
-                          required></textarea>
+                <textarea
+                    id="message"
+                    name="message"
+                    class="contact-form__textarea"
+                    placeholder="Ваше повідомлення"
+                    required></textarea>
             </div>
 
-            <button class="contact-form__button" type="submit">
+            <button type="submit" class="contact-form__button">
                 Надіслати
             </button>
 
         </form>
 
-        <aside class="sidebar sidebar--social">
-            <h3 class="sidebar__title">Соціальні мережі</h3>
-
-            <ul>
-                <li><a href="https://github.com/">GitHub</a></li>
-                <li><a href="https://telegram.org/">Telegram</a></li>
-            </ul>
-        </aside>
-
     </main>
 
     <footer class="footer">
-        <p>© 2026 Мій вебсайт</p>
+        <div class="footer__inner">
+
+            <p class="footer__text">
+                &copy; 2026 Навчальний вебпроєкт
+            </p>
+
+            <section class="footer__contacts">
+                <h2 class="footer__title">Наші контакти</h2>
+                <ul class="footer__list">
+                    <li>Email: example@example.com</li>
+                    <li>Телефон: +380 00 000 00 00</li>
+                    <li>Адреса: Запоріжжя, Україна</li>
+                </ul>
+            </section>
+
+        </div>
     </footer>
+
+</div>
 
 </body>
 </html>
