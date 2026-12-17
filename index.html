@@ -2,8 +2,10 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Головна</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Лабораторна робота №5</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -11,160 +13,151 @@
 <div class="layout">
 
     <header class="header">
-        <h1 class="header__title">Лабораторна №4</h1>
+        <h1>Лабораторна робота №5</h1>
 
-        <nav class="nav">
-            <a href="index.html" class="nav__link">Головна</a>
-            <a href="about.html" class="nav__link">Про нас</a>
-            <a href="contacts.html" class="nav__link nav__link--cta">
-                Контакти
-            </a>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="contacts.html">Контакти</a>
         </nav>
     </header>
 
     <aside class="sidenav">
+        <h2>Навігація</h2>
 
-        <section class="sidebar">
-            <h2 class="sidebar__title">Корисні посилання</h2>
-            <ul class="sidebar__list">
-                <li>
-                    <a href="https://developer.mozilla.org/">
-                        MDN Web Docs
-                    </a>
-                </li>
-            </ul>
-        </section>
+        <ul>
+            <li><a href="#news">Останні новини</a></li>
+            <li><a href="#contacts">Наші контакти</a></li>
+        </ul>
 
-        <section class="sidebar">
-            <h2 class="sidebar__title">Цінності</h2>
-            <ul class="sidebar__list">
-                <li>Якість коду та прозорість</li>
-                <li>Навчання через практику</li>
-                <li>Комунікація та підтримка</li>
-            </ul>
-        </section>
+        <h2>Технології</h2>
 
-        <section class="sidebar">
-            <h2 class="sidebar__title">Соціальні мережі</h2>
-            <ul class="sidebar__list">
-                <li><a href="https://facebook.com">Facebook</a></li>
-                <li><a href="https://instagram.com">Instagram</a></li>
-                <li><a href="https://linkedin.com">LinkedIn</a></li>
-            </ul>
-        </section>
-
+        <ul>
+            <li>HTML</li>
+            <li>CSS Grid</li>
+            <li>Flexbox</li>
+            <li>Responsive Design</li>
+        </ul>
     </aside>
 
     <main class="main">
 
-        <section class="news">
-            <h2 class="news__title">Останні новини</h2>
+        <h2 id="news">Останні новини</h2>
 
-            <div class="news__list">
+        <div class="news-grid">
 
-                <article class="news-card">
-                    <figure class="media media--framed">
+            <article class="news-card">
+
+                <figure class="media">
+                    <picture>
+                        <source type="image/avif"
+                                srcset="photo.avif">
+
+                        <source type="image/webp"
+                                srcset="photo.webp">
+
                         <img
                             src="photo_2026-10-30_10-51-47.jpg"
-                            alt="Перша новина"
-                            class="media__img">
-                    </figure>
+                            alt="Ілюстрація новини"
+                            class="media__img"
+                            loading="lazy"
+                            decoding="async">
+                    </picture>
+                </figure>
 
-                    <h3 class="news-card__title">
-                        Старт навчального веб-проєкту
-                    </h3>
+                <div class="news-card__body">
+                    <h3>Адаптивний дизайн</h3>
+                    <p>Створення сайтів для різних пристроїв.</p>
+                </div>
 
-                    <p class="news-card__excerpt">
-                        Розпочинаємо роботу над створенням
-                        сучасного вебсайту.
-                    </p>
+                <div class="news-card__meta">
+                    <time>17.12.2026</time>
+                    <a class="button" href="#">Читати далі</a>
+                </div>
 
-                    <div class="news-card__meta">
-                        <time datetime="2026-10-30">
-                            30.10.2026
-                        </time>
-                        <a href="about.html" class="news-card__link">
-                            Читати далі
-                        </a>
-                    </div>
-                </article>
+            </article>
 
-                <article class="news-card">
-                    <figure class="media media--framed">
+            <article class="news-card">
+
+                <figure class="media">
+                    <picture>
+                        <source type="image/avif"
+                                srcset="photo.avif">
+
+                        <source type="image/webp"
+                                srcset="photo.webp">
+
                         <img
                             src="photo_2026-10-30_10-51-47.jpg"
-                            alt="Друга новина"
-                            class="media__img">
-                    </figure>
+                            alt="Ілюстрація новини"
+                            class="media__img"
+                            loading="lazy"
+                            decoding="async">
+                    </picture>
+                </figure>
 
-                    <h3 class="news-card__title">
-                        Flexbox та Grid
-                    </h3>
+                <div class="news-card__body">
+                    <h3>CSS Grid та Flexbox</h3>
+                    <p>Сучасні інструменти побудови макетів.</p>
+                </div>
 
-                    <p class="news-card__excerpt">
-                        Вивчаємо сучасні способи розміщення
-                        елементів вебсторінки.
-                    </p>
+                <div class="news-card__meta">
+                    <time>17.12.2026</time>
+                    <a class="button" href="#">Читати далі</a>
+                </div>
 
-                    <div class="news-card__meta">
-                        <time datetime="2026-11-01">
-                            01.11.2026
-                        </time>
-                        <a href="about.html" class="news-card__link">
-                            Читати далі
-                        </a>
-                    </div>
-                </article>
+            </article>
 
-                <article class="news-card">
-                    <figure class="media media--framed">
+            <article class="news-card">
+
+                <figure class="media">
+                    <picture>
+                        <source type="image/avif"
+                                srcset="photo.avif">
+
+                        <source type="image/webp"
+                                srcset="photo.webp">
+
                         <img
                             src="photo_2026-10-30_10-51-47.jpg"
-                            alt="Третя новина"
-                            class="media__img">
-                    </figure>
+                            alt="Ілюстрація новини"
+                            class="media__img"
+                            loading="lazy"
+                            decoding="async">
+                    </picture>
+                </figure>
 
-                    <h3 class="news-card__title">
-                        Оновлення сайту
-                    </h3>
+                <div class="news-card__body">
+                    <h3>React</h3>
+                    <p>Розробка сучасних вебзастосунків.</p>
+                </div>
 
-                    <p class="news-card__excerpt">
-                        Покращено структуру сторінок
-                        та адаптивність інтерфейсу.
-                    </p>
+                <div class="news-card__meta">
+                    <time>17.12.2026</time>
+                    <a class="button" href="#">Читати далі</a>
+                </div>
 
-                    <div class="news-card__meta">
-                        <time datetime="2026-11-05">
-                            05.11.2026
-                        </time>
-                        <a href="about.html" class="news-card__link">
-                            Читати далі
-                        </a>
-                    </div>
-                </article>
+            </article>
 
-            </div>
-        </section>
+        </div>
 
     </main>
 
-    <footer class="footer">
+    <footer class="footer" id="contacts">
+
         <div class="footer__inner">
 
             <p class="footer__text">
-                &copy; 2026 Навчальний вебпроєкт
+                © 2026. Лабораторна робота №5
             </p>
 
-            <section class="footer__contacts">
-                <h2 class="footer__title">Наші контакти</h2>
-                <ul class="footer__list">
-                    <li>Email: example@example.com</li>
-                    <li>Телефон: +380 00 000 00 00</li>
-                    <li>Адреса: Запоріжжя, Україна</li>
-                </ul>
-            </section>
+            <div class="footer__contacts">
+                <h3>Наші контакти</h3>
+                <p>Запорізький національний університет</p>
+                <a href="contacts.html">Контактна інформація</a>
+            </div>
 
         </div>
+
     </footer>
 
 </div>
