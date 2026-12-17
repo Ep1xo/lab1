@@ -1,3 +1,6 @@
+@use "variables" as *;
+@use "mixins" as *;
+
 /* CSS variables */
 
 :root {
@@ -80,9 +83,7 @@ a:hover {
 }
 
 .header nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
+    @include flex-wrap-gap(20px);
 }
 
 /* Sidebar */
@@ -124,7 +125,7 @@ a:hover {
 
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: $card-radius;
 
     overflow: hidden;
 }
@@ -180,12 +181,13 @@ a:hover {
 
     background: var(--brand-600);
     color: white;
+    &:hover {
+        background: var(--brand);
+        text-decoration: none;
+    }
 }
 
-.button:hover {
-    background: var(--brand);
-    text-decoration: none;
-}
+
 
 /* Footer */
 
@@ -217,7 +219,7 @@ a:hover {
 
 /* Tablet breakpoint */
 
-@media (min-width: 640px) {
+@media (min-width: $tablet) {
 
     .layout {
         grid-template-columns: 220px minmax(0, 1fr);
@@ -241,7 +243,7 @@ a:hover {
 
 /* Desktop breakpoint */
 
-@media (min-width: 1024px) {
+@media (min-width: $desktop) {
 
     .layout {
         grid-template-columns: 280px minmax(0, 1fr);
@@ -280,4 +282,21 @@ a:hover {
             #fff 8%
         );
     }
+}
+
+.contact-form {
+    display: grid;
+    gap: 16px;
+    max-width: 600px;
+    &__item { display: grid; gap: 6px; }
+    &__input, &__textarea {
+        padding: 10px;
+        font: inherit;
+        color: var(--fg);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+    }
+    &__textarea { min-height: 120px; resize: vertical; }
+    &__button { @extend .button; border: 0; cursor: pointer; font: inherit; }
 }

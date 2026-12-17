@@ -5,21 +5,14 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1">
 
-    <title>Лабораторна робота №5</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Лабораторна робота №6</title>
+    <link rel="stylesheet" href="/scss/main.scss">
 </head>
 <body>
 
 <div class="layout">
 
-    <header class="header">
-        <h1>Лабораторна робота №5</h1>
-
-        <nav>
-            <a href="index.html">Головна</a>
-            <a href="contacts.html">Контакти</a>
-        </nav>
-    </header>
+    {{> header}}
 
     <aside class="sidenav">
         <h2>Навігація</h2>
@@ -142,23 +135,7 @@
 
     </main>
 
-    <footer class="footer" id="contacts">
-
-        <div class="footer__inner">
-
-            <p class="footer__text">
-                © 2026. Лабораторна робота №5
-            </p>
-
-            <div class="footer__contacts">
-                <h3>Наші контакти</h3>
-                <p>Запорізький національний університет</p>
-                <a href="contacts.html">Контактна інформація</a>
-            </div>
-
-        </div>
-
-    </footer>
+    {{> footer}}
 
 </div>
 

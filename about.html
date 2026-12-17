@@ -4,23 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Про нас</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/scss/main.scss">
 </head>
 <body>
 
 <div class="layout">
 
-    <header class="header">
-        <h1 class="header__title">Лабораторна №4</h1>
-
-        <nav class="nav">
-            <a href="index.html" class="nav__link">Головна</a>
-            <a href="about.html" class="nav__link">Про нас</a>
-            <a href="contacts.html" class="nav__link nav__link--cta">
-                Контакти
-            </a>
-        </nav>
-    </header>
+    {{> header}}
 
     <aside class="sidenav">
 
@@ -80,24 +70,7 @@
 
     </main>
 
-    <footer class="footer">
-        <div class="footer__inner">
-
-            <p class="footer__text">
-                &copy; 2026 Навчальний вебпроєкт
-            </p>
-
-            <section class="footer__contacts">
-                <h2 class="footer__title">Наші контакти</h2>
-                <ul class="footer__list">
-                    <li>Email: example@example.com</li>
-                    <li>Телефон: +380 00 000 00 00</li>
-                    <li>Адреса: Запоріжжя, Україна</li>
-                </ul>
-            </section>
-
-        </div>
-    </footer>
+    {{> footer}}
 
 </div>
 
